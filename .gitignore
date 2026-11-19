@@ -1,2 +1,9 @@
 /node_modules
 /.env
+# Added by Auto-Setup
+.env
+.env.*
+*.env
+dist/
+build/
+
